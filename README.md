@@ -40,10 +40,10 @@ The analysis explores:
 - Opportunities and trends in the job market.
 
 ## Project Files
-- **Power BI Dashboard:** Interactive `.pbix` file.
-- **Project Documentation:** Detailed project report.
-- **Presentation:** Project overview and findings.
-- **Screenshots:** Dashboard visualizations.
+
+- [Power BI Dashboard (.pbix)](Job_Market_Analysis.pbix)
+- [Project Documentation (.docx)](Project%20Documentation.docx)
+- [Project Presentation (.pptx)](Project%20Presentation.pptx)
 
 ## Skills Demonstrated
 Python | Data Cleaning | Exploratory Data Analysis | Data Visualization | Power BI | Business Intelligence | Analytical Thinking
